@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Prediction Result</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Prediction Result</h1>
+<p><strong>Predicted:</strong> {% if prediction == 1 %}Passed{% else %}Failed{% endif %}</p>
+<p><strong>Probability of passing:</strong> {{ probability * 100 }}%</p>
+
+
+<h3>Input values</h3>
+<ul>
+<li>Age: {{ age }}</li>
+<li>Study hours/week: {{ study_hours }}</li>
+<li>Previous grade: {{ previous_grade }}</li>
+<li>Absences: {{ absences }}</li>
+</ul>
+
+
+<img src="/static/performance_graph.png" alt="performance graph" style="max-width:100%;height:auto;">
+
+
+<p><a href="/">Make another prediction</a></p>
+</div>
+</body>
+</html>

@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background:#f4f7fb; color:#222; }
+.container { max-width:640px; margin:30px auto; background:white; padding:20px; border-radius:8px; box-shadow:0 6px 20px rgba(0,0,0,0.08); }
+h1{margin-top:0}
+form label{display:block;margin:10px 0}
+input[type=number]{width:100%;padding:8px;border-radius:4px;border:1px solid #ccc}
+button{background:#2b7cff;color:white;padding:10px 14px;border:none;border-radius:6px;cursor:pointer}
+.note{font-size:0.9em;color:#555}

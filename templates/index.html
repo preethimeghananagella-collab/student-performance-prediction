@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Student Performance Prediction</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Student Performance Predictor</h1>
+<form action="/predict" method="post">
+<label>Age: <input type="number" name="age" value="17" min="14" max="22"></label>
+<label>Study hours per week: <input type="number" name="study_hours" value="6" min="0" max="100"></label>
+<label>Previous grade (0-100): <input type="number" name="previous_grade" value="60" min="0" max="100"></label>
+<label>Absences: <input type="number" name="absences" value="1" min="0" max="365"></label>
+<button type="submit">Predict</button>
+</form>
+
+
+<p class="note">Note: This demo model is trained on a tiny sample dataset. Use a larger dataset for production.</p>
+</div>
+</body>
+</html>
