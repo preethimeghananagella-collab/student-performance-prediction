@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ML model files
+*.pkl
+*.pk1
+
+# Virtual environment
+venv/
+.env/
